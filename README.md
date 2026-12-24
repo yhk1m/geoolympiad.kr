@@ -112,5 +112,5 @@ CHANGELOG-2026-05-06.md     중복 신청 막기와 수험번호 빈 자리 채�
 
 ## 만든 사람
 
-양정고등학교 지리교사 김용현  
-문의: bgnlkim@gmail.com
+© 2026 Yonghyun Kim  
+문의: yhk1m@muse.ai

@@ -23,22 +23,22 @@ export default function Footer() {
             <div className="sm:hidden text-left text-xs text-[#666] space-y-1 pt-2 border-t border-[#ddd] mt-1">
               <div className="space-y-0.5">
                 <p><span className="whitespace-nowrap">접수 및 시험 문의</span> <a href="mailto:ilovejos@korea.kr" className="underline hover:text-[#333] font-bold">ilovejos@korea.kr</a></p>
-                <p><span className="whitespace-nowrap">신청 시스템 문의</span> <a href="mailto:bgnlkim@gmail.com" className="underline hover:text-[#333] font-bold">bgnlkim@gmail.com</a></p>
+                <p><span className="whitespace-nowrap">신청 시스템 문의</span> <a href="mailto:yhk1m@muse.ai" className="underline hover:text-[#333] font-bold">yhk1m@muse.ai</a></p>
               </div>
               <div className="h-1.5" />
               <p>Copyright 2026. 전국지리교사연합회. All Right Reserved.</p>
-              <p>Powered by 양정고등학교 김용현</p>
+              <p>Powered by Yonghyun Kim</p>
             </div>
           </div>
           {/* PC: 문의/저작권을 오른쪽에 표시 */}
           <div className="hidden sm:block text-left text-sm text-[#666] space-y-1 pt-1">
             <div className="space-y-0.5">
               <p><span className="whitespace-nowrap">접수 및 시험 문의</span> <a href="mailto:ilovejos@korea.kr" className="underline hover:text-[#333] font-bold">ilovejos@korea.kr</a></p>
-              <p><span className="whitespace-nowrap">신청 시스템 문의</span> <a href="mailto:bgnlkim@gmail.com" className="underline hover:text-[#333] font-bold">bgnlkim@gmail.com</a></p>
+              <p><span className="whitespace-nowrap">신청 시스템 문의</span> <a href="mailto:yhk1m@muse.ai" className="underline hover:text-[#333] font-bold">yhk1m@muse.ai</a></p>
             </div>
             <div className="h-2" />
             <p>Copyright 2026. 전국지리교사연합회. All Right Reserved.</p>
-            <p>Powered by 양정고등학교 김용현</p>
+            <p>Powered by Yonghyun Kim</p>
           </div>
         </div>
       </div>

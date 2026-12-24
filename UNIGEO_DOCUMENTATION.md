@@ -518,7 +518,7 @@ Supabase가 설정되지 않은 환경(`isSupabaseConfigured === false`)에서 �
 
 ```
 신청 시스템 문의 : bgmlkim@gmail.com
-Copyright 2026. 양정고등학교 김용현. All Rights Reserved.
+© 2026 Yonghyun Kim | yhk1m@muse.ai
 ```
 
 ---
